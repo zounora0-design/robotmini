@@ -1,0 +1,6 @@
+../Core/Src/ibus.c:10:13:ibus_memzero	24	static
+../Core/Src/ibus.c:19:6:ibus_init	16	static
+../Core/Src/ibus.c:29:10:ibus_crc16	24	static
+../Core/Src/ibus.c:45:13:ibus_parse_channels	24	static
+../Core/Src/ibus.c:54:5:ibus_feed	24	static
+../Core/Src/ibus.c:129:5:ibus_feed_frame	32	static
